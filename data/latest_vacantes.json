@@ -1,54 +1,54 @@
 {
-  "updatedAt": "2026-12-09T06:29:26.305Z",
+  "updatedAt": "2026-12-10T00:38:19.334Z",
   "total": 14,
   "vacantes": [
     {
-      "id": "Santa_Rosa_AGROTECNICA_AUXILIAR_DOCENTE_JORNADA_EXTENDIDA_9181___2376-0-CBTP-0-4-5-ADJE-NINGUNA-M-15/3/2017-PP-C",
+      "id": "Santa_Rosa_AGROTECNICA_ECONOMIA_2460_6º_I_2376-0-TPA_Z1-6º-I-PROF-ECONO-M-1/3/2015-PP-3",
       "sede": "Sede Santa Rosa",
       "localidad": "Santa Rosa",
       "sheetId": "1SVcKTlPHT0i4mwdCCpyLq1FnM8QLvOn_22FCmAg7jsM",
       "sheetType": "Interinatos y Suplencias",
-      "fechaDesignacion": "09/12/2026",
+      "fechaDesignacion": "10/12/2026",
       "colegio": "AGROTECNICA",
-      "materia": "AUXILIAR DOCENTE JORNADA EXTENDIDA 9181",
-      "horas": "18",
-      "curso": "N/D",
-      "division": "N/D",
-      "ciclo": "CBTP",
+      "materia": "ECONOMIA 2460",
+      "horas": "3",
+      "curso": "6º",
+      "division": "I",
+      "ciclo": "CO",
       "orientacion": "",
       "turno": "M",
-      "horarios": "LU: 0745 1300 | MA: 0745 1300 | MI: 0745 1300 | JU: 0745 1300 | VIE: 0745 1300",
-      "motivo": "COMISION DE SERVICIO",
+      "horarios": "MA: 0745 0905 | VIE: 0825 0905",
+      "motivo": "ART 139 / ART 159P",
       "revista": "FUNCIONAL",
-      "cupof": "2376-0-CBTP-0-4-5-ADJE-NINGUNA-M-15/3/2017-PP-C",
+      "cupof": "2376-0-TPA Z1-6º-I-PROF-ECONO-M-1/3/2015-PP-3",
       "linkSheet": "https://docs.google.com/spreadsheets/d/1SVcKTlPHT0i4mwdCCpyLq1FnM8QLvOn_22FCmAg7jsM/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:17.348Z"
+      "detectedAt": "2026-12-10T00:38:08.255Z"
     },
     {
-      "id": "Santa_Rosa_FERNANDO_ARAOZ_BIOLOGIA_9197_2º_I_2352-0-CB-2º-I-PROF-BIOL-M-1/3/2011-PP-3",
+      "id": "Santa_Rosa_SAN_MARTIN_MATEMATICA_9434_6º_I_2402-0-CSN-6º-I-PROF-MAT-M-1/3/2015-PP-3",
       "sede": "Sede Santa Rosa",
       "localidad": "Santa Rosa",
       "sheetId": "1SVcKTlPHT0i4mwdCCpyLq1FnM8QLvOn_22FCmAg7jsM",
       "sheetType": "Interinatos y Suplencias",
-      "fechaDesignacion": "09/12/2026",
-      "colegio": "FERNANDO ARAOZ",
-      "materia": "BIOLOGIA 9197",
+      "fechaDesignacion": "10/12/2026",
+      "colegio": "SAN MARTIN",
+      "materia": "MATEMATICA 9434",
       "horas": "3",
-      "curso": "2º",
+      "curso": "6º",
       "division": "I",
-      "ciclo": "CB",
-      "orientacion": "",
+      "ciclo": "CO",
+      "orientacion": "CN",
       "turno": "M",
-      "horarios": "JU: 0920 1000 | VIE: 1050 1210",
-      "motivo": "RENUNCIA",
-      "revista": "INTERINO",
-      "cupof": "2352-0-CB-2º-I-PROF-BIOL-M-1/3/2011-PP-3",
+      "horarios": "MI: 1050 1210 | VIE: 1050 1130",
+      "motivo": "COMISION  DE SERVICIO",
+      "revista": "FUNCIONAL",
+      "cupof": "2402-0-CSN-6º-I-PROF-MAT-M-1/3/2015-PP-3",
       "linkSheet": "https://docs.google.com/spreadsheets/d/1SVcKTlPHT0i4mwdCCpyLq1FnM8QLvOn_22FCmAg7jsM/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:17.348Z"
+      "detectedAt": "2026-12-10T00:38:08.255Z"
     },
     {
       "id": "General_Acha_ESCUELA_NORMAL_BIOLOGIA_9165_1º_I_2403-0-CB-1º-I-PROF-BIOL-T-1/12/2009-PP-3",
@@ -72,7 +72,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:19.556Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "General_Acha_ESCUELA_NORMAL_BIOLOGIA_9197_3º_I_2403-0-CB-3º-I-PROF-BIOL-T-27/2/2012-PP-3",
@@ -96,7 +96,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:19.557Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "General_Acha_ESCUELA_NORMAL_BIOLOGIA_9197_2º_I_2403-0-CB-2º-I-PROF-BIOL-M-1/3/2011-PP-3",
@@ -120,7 +120,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:19.557Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "General_Acha_MARIANO_ACHA_BIOLOGIA_9197_3º_I_2334-0-CB-3º-I-PROF-BIOL-T-27/2/2012-PP-3",
@@ -144,7 +144,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:19.557Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "General_Acha_MARIANO_ACHA_BIOLOGIA_9433_4º_I_2334-0-INFORM-4º-I-PROF-BIOL-T-1/3/2013-PP-4",
@@ -168,7 +168,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:19.557Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "General_Acha_VALLE_ARGENTINO_FILOSOFIA_2620_6º_I_2330-0-CSN-6º-I-PROF-FILO-M-1/3/2015-PP-4",
@@ -192,7 +192,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:19.557Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "General_Acha_ESCUELA_NORMAL_LENGUA_EXTRANJERA_INGLES_9189_6º_II_2403-0-CSOC-6º-II-PROF-LEEXINGLES-M-1/3/2015-PP-3",
@@ -216,7 +216,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": "Inglés",
-      "detectedAt": "2026-12-09T06:29:19.557Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "General_Acha_ESCUELA_NORMAL_LENGUA_Y_LITERATURA_9432_4º_I_2403-0-ECADM-4º-I-PROF-LENGLIT-T-1/3/2013-PP-4",
@@ -240,7 +240,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": "Lengua y Literatura",
-      "detectedAt": "2026-12-09T06:29:19.557Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "General_Acha_ESCUELA_NORMAL_QUIMICA_FISICA_9176_1º_II_2403-0-CB-1º-II-PROF-QUIMFISC-M-27/2/2012-PP-3",
@@ -264,7 +264,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:19.557Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "General_Acha_ESCUELA_NORMAL_QUIMICA_FISICA_9176_1º_I_2403-0-CB-1º-I-PROF-QUIMFISC-T-27/2/2012-PP-3",
@@ -288,7 +288,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:19.557Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "General_Acha_ESCUELA_NORMAL_QUIMICA_FISICA_9202_2º_I_2403-0-CB-2º-I-PROF-QUIMFISC-M-1/3/2011-PP-3",
@@ -312,7 +312,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1G-J7cbDCr8bbBOYdkt4Kwmg44tXUb5Ydg7d7kQar2LI/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:19.557Z"
+      "detectedAt": "2026-12-10T00:38:12.871Z"
     },
     {
       "id": "Macachín_“20_DE_NOVIEMBRE”_MACACHIN_EDUCACION_ARTISTICA_MUSICA_1º_I_2318-0-CB-1º-I-PROF-EDARMUSICA-M-1/12/2009-PP-3",
@@ -336,7 +336,7 @@
       "linkSheet": "https://docs.google.com/spreadsheets/d/1R6PxiCnjDcgZrNoSG15jDp0PkQ4YECYJ7k8AkjsdpYU/edit?usp=sharing",
       "linkVozPorVos": "https://vozporvos.lapampa.edu.ar/",
       "matchedCategory": null,
-      "detectedAt": "2026-12-09T06:29:24.982Z"
+      "detectedAt": "2026-12-10T00:38:17.424Z"
     }
   ]
 }
